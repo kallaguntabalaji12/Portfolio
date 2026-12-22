@@ -7,13 +7,6 @@ Personal portfolio website for Balaji Kallagunta, aspiring software engineer and
 - CSS3
 - Vanilla JavaScript
 
-## Run locally
-Open `index.html` in your browser, or run:
-```bash
-python -m http.server 8000
-```
-Then visit http://localhost:8000.
-
 ## Deploy with GitHub Pages
 1. Create a public GitHub repository named `portfolio`.
 2. Upload `index.html`, `style.css`, `script.js`, and this README to the repository root.
