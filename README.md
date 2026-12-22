@@ -33,17 +33,6 @@ I am a Computer Science graduate pursuing a Post Graduate Diploma in Advanced Co
 - **Intermediate** — Sri Gowthami Jr. College, Chirala, Andhra Pradesh · 49%
 - **SSC** — Z. P. G. High School, Vetapalem, Andhra Pradesh · 82%
 
-## Run locally
-
-This is a static website; no package installation or build step is required.
-
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/kallaguntabalaji12/Portfolio.git
-   cd Portfolio
-   ```
-2. Open `index.html` in a browser, or serve the folder with any static file server.
-
 ## Deployment
 
 The site is hosted with GitHub Pages from the `main` branch. To configure it, open **Settings → Pages**, choose **Deploy from a branch**, then select `main` and `/(root)`.
