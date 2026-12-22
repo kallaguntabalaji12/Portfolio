@@ -12,7 +12,7 @@ Personal portfolio website for Balaji Kallagunta, aspiring software engineer and
 2. Upload `index.html`, `style.css`, `script.js`, and this README to the repository root.
 3. Open **Settings → Pages**.
 4. Select **Deploy from a branch**, choose `main` and `/ (root)`, then save.
-5. Your site will publish at https://kallaguntabalaji12.github.io/portfolio/
+5. Your site will publish at https://kallaguntabalaji12.github.io/Portfolio/
 
 ## Contact
 - GitHub: https://github.com/kallaguntabalaji12
