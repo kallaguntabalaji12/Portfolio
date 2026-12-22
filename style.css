@@ -14,6 +14,14 @@
 .hero-art{animation:artwork-in .9s .12s ease-out both}
 .float{animation:gentle-float 5s ease-in-out infinite}
 .f2{animation-delay:1.2s}
-.section.reveal,.contact.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.section.reveal,.contact.reveal{opacity:0;transform:translateY(38px) scale(.99);transition:opacity .9s ease,transform .9s ease}
 .section.reveal.is-visible,.contact.reveal.is-visible{opacity:1;transform:translateY(0)}
+.section.reveal.is-visible .skills article,.section.reveal.is-visible .project,.section.reveal.is-visible .timeline article{animation:rise-in .65s ease-out both}
+.section.reveal.is-visible .skills article:nth-child(2),.section.reveal.is-visible .projects>.project:nth-child(2),.section.reveal.is-visible .timeline article:nth-child(2){animation-delay:.1s}
+.section.reveal.is-visible .skills article:nth-child(3),.section.reveal.is-visible .projects>.project:nth-child(3),.section.reveal.is-visible .timeline article:nth-child(3){animation-delay:.2s}
+.section.reveal.is-visible .skills article:nth-child(4),.section.reveal.is-visible .timeline article:nth-child(4){animation-delay:.3s}
+.section.reveal.is-visible .skills article:nth-child(5){animation-delay:.4s}
+.section.reveal.is-visible .skills article:nth-child(6){animation-delay:.5s}
+.project,.skills article{transition:transform .28s ease,border-color .28s ease,box-shadow .28s ease}
+.project:hover,.skills article:hover{transform:translateY(-5px);border-color:#486184;box-shadow:0 12px 30px #0003}
 @media(prefers-reduced-motion:reduce){.hero-copy,.hero-art,.float{animation:none!important}.section.reveal,.contact.reveal{opacity:1;transform:none;transition:none}}
