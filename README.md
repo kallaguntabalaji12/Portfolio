@@ -30,7 +30,7 @@ I am a Computer Science graduate pursuing a Post Graduate Diploma in Advanced Co
 
 - **Post Graduate Diploma in Advanced Computing** — C-DAC ACTS, Pune
 - **B.Tech in Computer Science** — St. Ann's College of Engineering and Technology · CGPA: 7.49/10
-- **Intermediate** — Sri Gowthami Jr. College, Chirala · 49%
+- **Intermediate** — Sri Gowthami Jr. College, Chirala, Andhra Pradesh · 49%
 - **SSC** — Z. P. G. High School, Vetapalem, Andhra Pradesh · 82%
 
 ## Run locally
