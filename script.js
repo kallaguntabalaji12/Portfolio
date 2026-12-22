@@ -26,3 +26,25 @@ document.addEventListener('keydown', (event) => {
 });
 
 document.getElementById('year').textContent = new Date().getFullYear();
+
+if (
+  'IntersectionObserver' in window &&
+  !window.matchMedia('(prefers-reduced-motion: reduce)').matches
+) {
+  const revealObserver = new IntersectionObserver(
+    (entries, observer) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    },
+    { threshold: 0.12 },
+  );
+
+  document.querySelectorAll('.section, .contact').forEach((section) => {
+    section.classList.add('reveal');
+    revealObserver.observe(section);
+  });
+}
