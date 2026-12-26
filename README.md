@@ -1,45 +1,59 @@
-# Balaji Kallagunta — Personal Portfolio
+# Balaji Kallagunta | Portfolio
 
-> Aspiring Software Engineer · Full-stack Developer
+> A lightweight personal portfolio highlighting software engineering projects, skills, and education.
 
-My personal portfolio website, built to introduce my background, showcase selected projects, and share the technologies I work with.
+[![Live portfolio](https://img.shields.io/badge/Live%20Site-Visit-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://kallaguntabalaji12.github.io/Portfolio/)
+[![GitHub](https://img.shields.io/badge/GitHub-Source-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kallaguntabalaji12/Portfolio)
 
-**[View the live portfolio](https://kallaguntabalaji12.github.io/Portfolio/)**
+## Overview
 
-## About
+This responsive, static website introduces Balaji Kallagunta and presents selected work in full-stack development, data analytics, and machine learning. It is built with plain HTML, CSS, and JavaScript and has no package installation or build step.
 
-I am a Computer Science graduate pursuing a Post Graduate Diploma in Advanced Computing at C-DAC ACTS, Pune. I enjoy building practical applications and developing my skills in Java, backend engineering, full-stack development, and AI.
+## Highlights
 
-## Featured projects
+- Responsive navigation with keyboard-friendly controls
+- About, skills, projects, and education sections
+- Links to project repositories and professional profiles
+- Reduced-motion-aware reveal effects
+- Search and social sharing metadata
 
-| Project | Overview | Technologies |
-| --- | --- | --- |
-| [Context-Aware Sentiment Analysis](https://github.com/kallaguntabalaji12/Context-Aware-Sentiment-Analysis-Using-RoBERTa-and-BiLSTM) | NLP application combining contextual embeddings and sequence learning, with a Streamlit interface. | Python, PyTorch, RoBERTa, BiLSTM, Streamlit |
-| [Real-Time Sales Dashboard](https://github.com/kallaguntabalaji12/RealTimeSalesDashboard) | Dashboard for exploring sales KPIs, product trends, regional performance, and monthly growth. | Power BI, Excel, Power Query, DAX |
-| [FreelanceFinder](https://github.com/kallaguntabalaji12/Freelancefinder) | Web platform concept for connecting clients and freelancers through job posts and bids. | JavaScript, React |
+## Built With
 
-## Tech stack
+- HTML5
+- CSS3
+- Vanilla JavaScript
+- GitHub Pages
 
-- **Languages:** Java, Python, JavaScript, HTML, CSS
-- **Backend:** Spring, Spring Boot, Node.js, Express.js
-- **Frontend:** React, Bootstrap
-- **Data:** MySQL, Power BI, Power Query, DAX, Excel
-- **Tools:** Git, GitHub, VS Code, Google Colab
+## Run Locally
 
-## Education
+Clone the repository and serve the files from its root directory:
 
-- **Post Graduate Diploma in Advanced Computing** — C-DAC ACTS, Pune
-- **B.Tech in Computer Science** — St. Ann's College of Engineering and Technology · CGPA: 7.49/10
-- **Intermediate** — Sri Gowthami Jr. College, Chirala, Andhra Pradesh · 49%
-- **SSC** — Z. P. G. High School, Vetapalem, Andhra Pradesh · 82%
+```bash
+git clone https://github.com/kallaguntabalaji12/Portfolio.git
+cd Portfolio
+python3 -m http.server 8000
+```
+
+Open http://localhost:8000 in a browser. Any static HTTP server can be used.
 
 ## Deployment
 
-The site is hosted with GitHub Pages from the `main` branch. To configure it, open **Settings → Pages**, choose **Deploy from a branch**, then select `main` and `/(root)`.
+The live portfolio is hosted with GitHub Pages. The page metadata and canonical URL are configured for:
+
+https://kallaguntabalaji12.github.io/Portfolio/
+
+## Project Structure
+
+```text
+.
+├── index.html    # Page content and metadata
+├── style.css     # Layout, responsive styling, and motion
+├── script.js     # Navigation and progressive enhancements
+└── README.md
+```
 
 ## Connect
 
 - **GitHub:** [kallaguntabalaji12](https://github.com/kallaguntabalaji12)
 - **LinkedIn:** [Balaji Kallagunta](https://www.linkedin.com/in/balajikallagunta4425/)
-- **Instagram:** [@balaji_kallagunta_65](https://www.instagram.com/balaji_kallagunta_65)
 - **Email:** [kallaguntabalaji143@gmail.com](mailto:kallaguntabalaji143@gmail.com)
