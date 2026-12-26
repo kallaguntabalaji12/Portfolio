@@ -29,6 +29,9 @@
 .portfolio-lines i:nth-child(3){width:18px;background:#7ee4c2}
 
 .placement{background:radial-gradient(ellipse at 70% 20%,#2f4f76,#19253d 48%,#101827 82%)}
+.placement-project.featured{grid-column:1/-1;display:grid;grid-template-columns:.9fr 1.1fr}
+.placement-project.featured .visual{min-height:280px}
+.placement-project.featured .placement-window{width:76%;height:170px}
 .placement-window{position:relative;width:82%;height:155px;padding:17px;border:1px solid #4b6689;border-radius:8px;background:#111a2ade;box-shadow:0 14px 35px #090b1966}
 .placement-status{position:absolute;right:10px;top:-10px;padding:3px 7px;border:1px solid #59799d;border-radius:5px;background:#17253b;font:7px var(--mono);color:#b6d1f4}
 .placement-status i{display:inline-block;width:5px;height:5px;margin-right:5px;border-radius:50%;background:#7ee4c2;box-shadow:0 0 8px #7ee4c2}
