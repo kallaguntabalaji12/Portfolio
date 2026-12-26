@@ -7,6 +7,27 @@
 .certs a:hover{color:var(--blue);border-color:#526b91;background:#17243a}
 .certs a:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
 
+.object-detection{background:radial-gradient(ellipse at 70% 20%,#234c46,#142a30 48%,#101827 80%)}
+.camera-frame{position:relative;width:82%;height:155px;border:1px solid #4d7a72;border-radius:8px;background:linear-gradient(135deg,#1a3539,#0d2028);box-shadow:inset 0 0 45px #70c0aa14}
+.camera-frame:before{content:"";position:absolute;inset:22px 18px 12px;background-image:linear-gradient(#4d8075 1px,transparent 1px),linear-gradient(90deg,#4d8075 1px,transparent 1px);background-size:22px 22px;opacity:.18}
+.camera-status{position:absolute;z-index:2;top:-11px;right:10px;padding:3px 7px;border:1px solid #3e635d;border-radius:5px;background:#10231f;font:7px var(--mono);color:#b9d8d1}
+.camera-status i{display:inline-block;width:5px;height:5px;margin-right:5px;border-radius:50%;background:#7ee4c2;box-shadow:0 0 8px #7ee4c2}
+.detection-box{position:absolute;z-index:2;border:1.5px solid #7ee4c2;border-radius:3px}
+.detection-box span{position:absolute;left:-1px;top:-15px;padding:2px 5px;background:#7ee4c2;color:#0b1717;font:7px var(--mono);white-space:nowrap}
+.person-box{left:20%;top:42px;width:92px;height:86px}
+.phone-box{right:14%;top:70px;width:48px;height:45px}
+
+.portfolio{background:radial-gradient(ellipse at 70% 15%,#554a80,#202342 50%,#101827 82%)}
+.portfolio-window{width:82%;height:155px;padding:12px 13px;border:1px solid #665d95;border-radius:8px;background:#15172ad9;transform:rotate(-2deg);box-shadow:0 14px 35px #090b1966}
+.portfolio-nav{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #454766;padding-bottom:8px;font:7px var(--mono);color:#aab1cd}
+.portfolio-nav b{width:22px;height:22px;border-radius:6px;display:grid;place-items:center;background:linear-gradient(135deg,#79b2ff,#a783ff);color:#101526;font-size:8px}
+.portfolio-window h3{margin:18px 0 10px;font-size:16px;line-height:1.25}
+.portfolio-window h3 b{color:#ad98ff}
+.portfolio-lines{display:flex;gap:6px}
+.portfolio-lines i{display:block;width:38px;height:4px;border-radius:4px;background:#79b2ff}
+.portfolio-lines i:nth-child(2){width:28px;background:#a783ff}
+.portfolio-lines i:nth-child(3){width:18px;background:#7ee4c2}
+
 @keyframes rise-in{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
 @keyframes artwork-in{from{opacity:0;transform:translateY(12px) scale(.98)}to{opacity:1;transform:translateY(0) scale(1)}}
 @keyframes gentle-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
