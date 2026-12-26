@@ -17,6 +17,17 @@ This responsive, static website introduces Balaji Kallagunta and presents select
 - Reduced-motion-aware reveal effects
 - Search and social sharing metadata
 
+## Achievements
+
+- Completed a **B.Tech in Computer Science** with a CGPA of **7.49/10**.
+- Pursuing a **PG Diploma in Advanced Computing** at C-DAC ACTS, Pune.
+- Earned verified IBM and Claude Academy certificates:
+  - [IBM Certificate](https://www.credly.com/badges/d6bba4b7-8eae-4832-8bfd-cb07b260ba1b/linked_in_profile)
+  - [IBM Certificate](https://www.credly.com/badges/ba529c5a-34f5-485a-9f12-c95bc0b8f3f0/linked_in_profile)
+  - [Claude Academy Certificate](https://academy.claude.com/verify/8b49df12d487574dd32bba93ac3f4e91)
+  - [Claude Academy Certificate](https://academy.claude.com/verify/241de4e1e52b96a114b48d2b149d63c0)
+- Built and documented portfolio projects spanning full-stack development, data analytics, and NLP.
+
 ## Built With
 
 - HTML5
