@@ -6,6 +6,13 @@ My personal portfolio website, built to introduce my background, showcase select
 
 **[View the live portfolio](https://kallaguntabalaji12.github.io/Portfolio/)**
 
+## Project Status
+
+- **Status:** Live personal portfolio
+- **Purpose:** Present skills, education, and selected software projects
+- **Deployment:** GitHub Pages
+- **Current focus:** Responsive presentation and project discoverability
+
 ## About
 
 I am a Computer Science graduate pursuing a Post Graduate Diploma in Advanced Computing at C-DAC ACTS, Pune. I enjoy building practical applications and developing my skills in Java, backend engineering, full-stack development, and AI.
